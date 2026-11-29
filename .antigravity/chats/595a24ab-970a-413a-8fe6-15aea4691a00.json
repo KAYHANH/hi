@@ -4,5 +4,18 @@
   "createdAt": "2026-11-15T17:25:23.727Z",
   "filename": "595a24ab-970a-413a-8fe6-15aea4691a00.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "ca303065-dc34-496b-9031-c17f29e8c64d",
+      "role": "user",
+      "content": "/plugin marketplace add Jakeschincariol/linkedin-agent-skill\n\n/plugin install linkedin-agent",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-29T08:27:44.019Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
