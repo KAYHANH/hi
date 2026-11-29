@@ -40,6 +40,18 @@
       "created_at": "2026-11-29T08:30:45.216Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "b17a9b23-4847-44bd-9c79-dde9a97645e8",
+      "role": "agent",
+      "content": "The **`linkedin-agent`** plugin from `Jakeschincariol/linkedin-agent-skill` has been installed and configured both globally and directly within your repository.\n\n### Installation Summary\n- **Workspace Plugin Directory**: [.agents/plugins/linkedin-agent](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent)\n- **Manifest**: [plugin.json](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent/plugin.json)\n- **Status**: Installed and enabled (validated by `agy plugin validate`). All changes are saved and will automatically sync to `KAYHANH/hi`.\n\n### Available Skills (11 total)\n- **`/li-post`** ([SKILL.md](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent/skills/li-post/SKILL.md)) – Turn an idea into a post using 21 hook formulas.\n- **`/li-comment`** ([SKILL.md](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent/skills/li-comment/SKILL.md)) – High-signal comments tailored by post type.\n- **`/li-reply`** ([SKILL.md](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent/skills/li-reply/SKILL.md)) – Triage and respond to comments on your posts.\n- **`/li-profile`** ([SKILL.md](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent/skills/li-profile/SKILL.md)) – 12-part profile audit and section rewrite.\n- **`/li-plan`** ([SKILL.md](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent/skills/li-plan/SKILL.md)) – Weekly content and engagement planning.\n- **`/li-human`** ([SKILL.md](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent/skills/li-human/SKILL.md)) – AI fingerprint removal and 5-check human scoring.\n- **`/li-carousel`** ([SKILL.md](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent/skills/li-carousel/SKILL.md)) – Slide-by-slide copy for document posts.\n- **`/li-repurpose`** ([SKILL.md](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent/skills/li-repurpose/SKILL.md)) – Convert long-form assets into post series.\n- **`/li-dm`** ([SKILL.md](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent/skills/li-dm/SKILL.md)) – Connection requests and outreach sequences.\n- **`/li-inbox`** ([SKILL.md](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent/skills/li-inbox/SKILL.md)) – Triage DMs and connection requests.\n- **`/li-audit`** ([SKILL.md](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent/skills/li-audit/SKILL.md)) – Post-mortem performance analysis.\n\n> [!TIP]\n> You can set up your personalized voice profile template at [voice.md](https://github.com/KAYHANH/hi/blob/main/.agents/plugins/linkedin-agent/templates/voice.md) or copy it to `~/.claude/linkedin/voice.md`.",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "527d7ea6-7c82-4b26-8ddc-59270b8322d7",
+      "created_at": "2026-11-29T08:31:52.995Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
